@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p dist && cp 'Sample Card.html' dist/index.html && cp Sample.css Me.JPG dist/"
+  publish = "dist"
