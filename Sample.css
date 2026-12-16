@@ -1,0 +1,44 @@
+body {
+    margin: 20px;
+    /* challenge:
+    Set the font to Verdana.
+    */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+}
+
+.avatar {
+    width: 150px;
+}
+
+/* Challenge:
+1. Give he card div a class (name it card)
+2. Select the card class and give it a dotted blue border
+3 Add 20px of padding on all sides of the card
+*/
+
+.card {
+    width: 400px;
+    
+    /* Challenge
+    Replace the two marging properties with a single 
+    margin shorthand.*/
+
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #ddebf8;
+    color: #2b2839;
+    border-bottom: 5px solid #d8cefe;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
